@@ -1,0 +1,2 @@
+# amor
+lov u
